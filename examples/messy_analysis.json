@@ -1,0 +1,105 @@
+{
+    "tool": "DataLens AI",
+    "version": "1.0.0",
+    "dataset": "messy_data.csv",
+    "dataset_overview": {
+        "total_rows": 7,
+        "total_columns": 5,
+        "total_cells": 35
+    },
+    "data_quality": {
+        "score": 77.14,
+        "missing_cells": 3,
+        "missing_percentage": 8.57,
+        "duplicate_rows": 1,
+        "duplicate_percentage": 14.29,
+        "scoring_method": "MAX(0, 100 - missing_percentage - duplicate_percentage)",
+        "score_is_industry_standard": false
+    },
+    "missing_values_by_column": {
+        "CustomerID": {
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        "Name": {
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        "Age": {
+            "missing_count": 1,
+            "missing_percentage": 14.29
+        },
+        "City": {
+            "missing_count": 1,
+            "missing_percentage": 14.29
+        },
+        "MonthlySpend": {
+            "missing_count": 1,
+            "missing_percentage": 14.29
+        }
+    },
+    "column_profiles": {
+        "CustomerID": {
+            "data_type": "int64",
+            "missing_values": 0,
+            "unique_values": 6,
+            "total_values": 7
+        },
+        "Name": {
+            "data_type": "str",
+            "missing_values": 0,
+            "unique_values": 6,
+            "total_values": 7
+        },
+        "Age": {
+            "data_type": "float64",
+            "missing_values": 1,
+            "unique_values": 5,
+            "total_values": 6
+        },
+        "City": {
+            "data_type": "str",
+            "missing_values": 1,
+            "unique_values": 5,
+            "total_values": 6
+        },
+        "MonthlySpend": {
+            "data_type": "float64",
+            "missing_values": 1,
+            "unique_values": 5,
+            "total_values": 6
+        }
+    },
+    "numerical_statistics": {
+        "CustomerID": {
+            "count": 7.0,
+            "mean": 2003.5714285714287,
+            "std": 1.7182493859684491,
+            "min": 2001.0,
+            "25%": 2002.5,
+            "50%": 2004.0,
+            "75%": 2004.5,
+            "max": 2006.0
+        },
+        "Age": {
+            "count": 6.0,
+            "mean": 24.666666666666668,
+            "std": 2.943920288775949,
+            "min": 21.0,
+            "25%": 22.5,
+            "50%": 24.5,
+            "75%": 27.25,
+            "max": 28.0
+        },
+        "MonthlySpend": {
+            "count": 6.0,
+            "mean": 2333.3333333333335,
+            "std": 618.6005711819759,
+            "min": 1500.0,
+            "25%": 1900.0,
+            "50%": 2350.0,
+            "75%": 2875.0,
+            "max": 3000.0
+        }
+    }
+}

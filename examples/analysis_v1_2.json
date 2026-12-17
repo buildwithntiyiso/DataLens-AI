@@ -1,0 +1,261 @@
+{
+    "tool": "DataLens AI",
+    "version": "1.2.0",
+    "dataset": "sample_data.csv",
+    "dataset_overview": {
+        "total_rows": 10,
+        "total_columns": 6,
+        "total_cells": 60
+    },
+    "data_quality": {
+        "score": 95.0,
+        "missing_cells": 3,
+        "missing_percentage": 5.0,
+        "duplicate_rows": 0,
+        "duplicate_percentage": 0.0,
+        "scoring_method": "MAX(0, 100 - missing_percentage - duplicate_percentage)",
+        "score_is_industry_standard": false
+    },
+    "missing_values_by_column": {
+        "CustomerID": {
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        "Name": {
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        },
+        "Age": {
+            "missing_count": 1,
+            "missing_percentage": 10.0
+        },
+        "City": {
+            "missing_count": 1,
+            "missing_percentage": 10.0
+        },
+        "MonthlySpend": {
+            "missing_count": 1,
+            "missing_percentage": 10.0
+        },
+        "Orders": {
+            "missing_count": 0,
+            "missing_percentage": 0.0
+        }
+    },
+    "exact_duplicate_analysis": {
+        "duplicate_rows": 0,
+        "duplicate_percentage": 0.0
+    },
+    "potential_duplicate_analysis": {
+        "matching_columns": [
+            "Name",
+            "City"
+        ],
+        "potential_duplicate_groups": 1,
+        "potential_duplicate_rows": 2,
+        "groups": [
+            {
+                "row_numbers": [
+                    2,
+                    9
+                ],
+                "matching_values": {
+                    "Name": "Thabo",
+                    "City": "Pretoria"
+                },
+                "records_in_group": 2
+            }
+        ]
+    },
+    "column_profiles": {
+        "CustomerID": {
+            "data_type": "int64",
+            "missing_values": 0,
+            "unique_values": 10,
+            "total_values": 10,
+            "uniqueness_ratio": 1.0,
+            "high_uniqueness": true,
+            "numeric_analysis": {
+                "minimum": 1001,
+                "maximum": 1010,
+                "range": 9
+            }
+        },
+        "Name": {
+            "data_type": "str",
+            "missing_values": 0,
+            "unique_values": 9,
+            "total_values": 10,
+            "uniqueness_ratio": 0.9,
+            "high_uniqueness": true,
+            "text_analysis": {
+                "minimum_length": 5,
+                "maximum_length": 7,
+                "average_length": 5.6
+            },
+            "categorical_distribution": {
+                "Thabo": {
+                    "count": 2,
+                    "percentage": 20.0
+                },
+                "Amanda": {
+                    "count": 1,
+                    "percentage": 10.0
+                },
+                "Sipho": {
+                    "count": 1,
+                    "percentage": 10.0
+                },
+                "Lerato": {
+                    "count": 1,
+                    "percentage": 10.0
+                },
+                "David": {
+                    "count": 1,
+                    "percentage": 10.0
+                },
+                "Naledi": {
+                    "count": 1,
+                    "percentage": 10.0
+                },
+                "Michael": {
+                    "count": 1,
+                    "percentage": 10.0
+                },
+                "Zanele": {
+                    "count": 1,
+                    "percentage": 10.0
+                },
+                "Peter": {
+                    "count": 1,
+                    "percentage": 10.0
+                }
+            }
+        },
+        "Age": {
+            "data_type": "float64",
+            "missing_values": 1,
+            "unique_values": 8,
+            "total_values": 9,
+            "uniqueness_ratio": 0.8889,
+            "high_uniqueness": false,
+            "numeric_analysis": {
+                "minimum": 21.0,
+                "maximum": 30.0,
+                "range": 9.0
+            }
+        },
+        "City": {
+            "data_type": "str",
+            "missing_values": 1,
+            "unique_values": 6,
+            "total_values": 9,
+            "uniqueness_ratio": 0.6667,
+            "high_uniqueness": false,
+            "text_analysis": {
+                "minimum_length": 6,
+                "maximum_length": 12,
+                "average_length": 9.33
+            },
+            "categorical_distribution": {
+                "Pretoria": {
+                    "count": 3,
+                    "percentage": 33.33
+                },
+                "Johannesburg": {
+                    "count": 2,
+                    "percentage": 22.22
+                },
+                "Durban": {
+                    "count": 1,
+                    "percentage": 11.11
+                },
+                "Cape Town": {
+                    "count": 1,
+                    "percentage": 11.11
+                },
+                "Polokwane": {
+                    "count": 1,
+                    "percentage": 11.11
+                },
+                "Bloemfontein": {
+                    "count": 1,
+                    "percentage": 11.11
+                }
+            }
+        },
+        "MonthlySpend": {
+            "data_type": "float64",
+            "missing_values": 1,
+            "unique_values": 8,
+            "total_values": 9,
+            "uniqueness_ratio": 0.8889,
+            "high_uniqueness": false,
+            "numeric_analysis": {
+                "minimum": 1200.0,
+                "maximum": 3000.0,
+                "range": 1800.0
+            }
+        },
+        "Orders": {
+            "data_type": "int64",
+            "missing_values": 0,
+            "unique_values": 8,
+            "total_values": 10,
+            "uniqueness_ratio": 0.8,
+            "high_uniqueness": false,
+            "numeric_analysis": {
+                "minimum": 3,
+                "maximum": 10,
+                "range": 7
+            }
+        }
+    },
+    "numerical_statistics": {
+        "CustomerID": {
+            "count": 10.0,
+            "mean": 1005.5,
+            "std": 3.0276503540974917,
+            "min": 1001.0,
+            "25%": 1003.25,
+            "50%": 1005.5,
+            "75%": 1007.75,
+            "max": 1010.0
+        },
+        "Age": {
+            "count": 9.0,
+            "mean": 24.555555555555557,
+            "std": 3.0046260628866577,
+            "min": 21.0,
+            "25%": 22.0,
+            "50%": 24.0,
+            "75%": 26.0,
+            "max": 30.0
+        },
+        "MonthlySpend": {
+            "count": 9.0,
+            "mean": 1933.3333333333333,
+            "std": 570.087712549569,
+            "min": 1200.0,
+            "25%": 1500.0,
+            "50%": 1800.0,
+            "75%": 2200.0,
+            "max": 3000.0
+        },
+        "Orders": {
+            "count": 10.0,
+            "mean": 6.3,
+            "std": 2.2135943621178655,
+            "min": 3.0,
+            "25%": 5.0,
+            "50%": 6.0,
+            "75%": 7.75,
+            "max": 10.0
+        }
+    },
+    "profiling_settings": {
+        "high_uniqueness_threshold": 0.9,
+        "minimum_records_for_uniqueness_check": 5,
+        "maximum_category_values_displayed": 10
+    }
+}
